@@ -3,6 +3,9 @@
 ##  Autor
 Samuel Blandón Sánchez
 
+## Materia
+Estructura de Datos
+
 ## Objetivo
 Desarrollar una aplicación de consola en Java que gestione un inventario utilizando una estructura de datos tipo árbol binario de búsqueda.
 
