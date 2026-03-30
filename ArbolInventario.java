@@ -5,7 +5,7 @@ public class ArbolInventario {
         raiz = null;
     }
 
-    // Insertar producto (recursivo)
+    // Insertar (recursivo)
     public Producto insertarRecursivo(Producto raiz, int id, String nombre) {
         if (raiz == null) {
             return new Producto(id, nombre);
