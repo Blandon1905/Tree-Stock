@@ -1,6 +1,7 @@
 # Tree-Stock - Sistema de Inventario con Árbol Binario
 
-## Samuel Blandón Sánchez
+##  Autor
+Samuel Blandón Sánchez
 
 ## Objetivo
 Desarrollar una aplicación de consola en Java que gestione un inventario utilizando una estructura de datos tipo árbol binario de búsqueda.
